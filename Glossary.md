@@ -1,8 +1,9 @@
-Reference: https://docs.google.com/document/d/193-AtS7MlB2w4buwiCyPjBoOhIbbByKgHWPpYnSR9VI/template/preview
+Reference: [Advanced Data Analytics Certificate glossary](https://docs.google.com/document/d/193-AtS7MlB2w4buwiCyPjBoOhIbbByKgHWPpYnSR9VI/template/preview?pli=1)
 
-Terms and definitions from all courses
+# Terms and definitions from all courses
 		
-A													
+### A
+													
 A/B testing: A way to compare two versions of something to find out which version performs better													
 
 Absolute values: (Refer to observed values)								
@@ -42,9 +43,10 @@ Assignment: The process of storing a value in a variable
 
 Attribute: A value associated with an object or class which is referenced by name using dot notation
 	
-Average: The distance between each cluster’s centroid and other clusters’ centroids		
+Average: The distance between each cluster’s centroid and other clusters’ centroids	
 
-B
+### B
+
 Backward elimination: A stepwise variable selection process that begins with the full model, with all possible independent variables, and removes the independent variable that adds the least explanatory power to the model
 
 Bagging: A technique used by certain kinds of models that use ensembles of base learners to make predictions; refers to the combination of bootstrapping and aggregating
@@ -85,9 +87,9 @@ break: A keyword that lets a user escape a loop without triggering any ELSE stat
 
 Business Intelligence Analyst: (Refer to Business Intelligence Engineer)
 
-Business Intelligence Engineer: A data professional who uses their knowledge of business trends and databases to organize information and make it accessible; also referred to as a Business Intelligence Analyst										
+Business Intelligence Engineer: A data professional who uses their knowledge of business trends and databases to organize information and make it accessible; also referred to as a Business Intelligence Analyst		
 
-C													
+### C													
 Categorical data: Data that is divided into a limited number of qualitative groups															Categorical variables: Variables that contain a finite number of groups or categories															Causation: Describes a cause-and-effect relationship where one variable directly causes the other to change in a particular way																			
 Cells: The modular code input and output fields into which Jupyter Notebooks are partitioned
 Central Limit Theorem: The idea that the sampling distribution of the mean approaches a normal distribution as the sample size increases	
@@ -157,7 +159,7 @@ CSV file: A plaintext file that uses commas to separate distinct values from one
 
 Customer churn: The business term that describes how many and at what rate customers stop using a product or service, or stop doing business with a company								
 
-D	
+### D	
 Data anonymization: The process of protecting people's private or sensitive data by eliminating PII												
 
 Data cleaning: The process of formatting data and removing unwanted material															
@@ -216,7 +218,7 @@ Dynamic typing: Variables that can point to objects of any data type
 
 Dynamic value: A value the user inputs or the output of a program, an operation, or a function	
 
-E													
+### E													
 Econometrics: A branch of economics that uses statistics to analyze economic problems														Edge computing: A way of distributing computational tasks over a bunch of nearby processors (i.e., computers) that is good for speed and resiliency and does not depend on a single source of computational power								
 
 elif: A reserved keyword that executes subsequent conditions when the previous conditions are not true 
@@ -248,7 +250,7 @@ Extra Sum of Squares F-test: Quantifies the difference between the amount of var
 
 Extrapolation: A model’s ability to predict new values that fall outside of the range of values in the training data	
 										
-F													
+### F													
 F1-Score: The harmonic mean of precision and recall																		
 False positive: A test result that indicates something is present when it really is not						
 Feature engineering: The process of using practical, statistical, and data science knowledge to select, transform, or extract characteristics, properties, and attributes from raw data															Feature extraction: A type of feature engineering that involves taking multiple features to create a new one that would improve the accuracy of the algorithm																	Feature selection: A type of feature engineering that involves selecting the features in the data that contribute the most to predicting the response variable																		Feature transformation: A type of feature engineering that involves modifying existing features in a way that improves accuracy when training the model	
@@ -266,7 +268,7 @@ Forward selection: A stepwise variable selection process that begins with the nu
 
 Function: A body of reusable code for performing specific processes or tasks	
 			
-G												
+### G												
 Generator(): A function that returns an object (iterator) which can be iterated over (one value at a time)	
 											
 Global outliers: Values that are completely different from the overall data group and have no association with any other outliers																			
@@ -279,7 +281,7 @@ groupby(): A pandas DataFrame method that groups rows of the dataframe together 
 										
 Grouping: The process of aggregating individual observations of a variable into groups	
 	
-H													
+### H													
 Hackathon: An event where programmers and data professionals come together and work on a project
 												
 Head(): A function that returns a preview of the column names and the first few rows of a dataset
@@ -298,7 +300,7 @@ Hyperparameters: Parameters that can be set by the modeler before the model is t
 
 Hypothesis testing: A statistical procedure that uses sample data to evaluate an assumption about a population parameter
 
-I													
+### I													
 if: A reserved keyword that sets up a condition in Python
 
 iloc[]: A type of notation in pandas that indicates when the user wants to select by integer-location-based position	
@@ -358,12 +360,12 @@ items(): A dictionary method to retrieve both the dictionary’s keys and values
 
 Iteration: The repeated execution of a set of statements, where one iteration is the single execution of a block of code
 
-J													
+### J													
 
 Joining: The process of augmenting data by adding values from other datasets; one of the six practices of EDA																			
 JSON file: A data storage file that is saved in a JavaScript format																		Jupyter Notebook: An open-source web application for creating and sharing documents containing live code, mathematical formulas, visualizations, and text				
 
-K																		
+### K																		
 K-means: An unsupervised partitioning algorithm used to organize unlabeled data into groups, or clusters																			
 Kernel: An underlying core program, like Python																			
 Keys: The shared points of reference between different dataframes
@@ -371,7 +373,7 @@ Keys: The shared points of reference between different dataframes
 keys(): A dictionary method to retrieve only the dictionary’s keys
 
 Keyword: A special word in a programming language that is reserved for a specific purpose and that can only be used for that purpose										
-L																			
+### L																			
 Label encoding: Data transformation technique where each category is assigned a unique number instead of a qualitative value	
 
 Large Language Model (LLM): A type of AI algorithm that uses deep learning techniques to identify patterns in text and map how different words and phrases relate to each other 															
@@ -406,8 +408,7 @@ Loop: A block of code used to carry out iterations
 Loss function: A function that measures the distance between the observed values and the model’s estimated values																			
 Lower limit: When constructing an interval, the calculation of the sample means minus the margin of error											
 
-
-M													
+### M													
 
 Machine learning: The use and development of algorithms and statistical models to teach computer systems to analyze and discover patterns in data						
 MAE (Mean Absolute Error): The average of the absolute difference between the predicted and actual values																			
@@ -454,7 +455,7 @@ Mutability: The ability to change the internal state of a data structure
 
 Mutually exclusive: The concept that two events are mutually exclusive if they cannot occur at the same time											
 
-N																			
+### N																			
 n_clusters: In K-means and agglomerative clustering models, a hyperparameter that specifies the number of clusters in the final model
 
 N-dimensional array: The core data object of NumPy; also referred to as “ndarray”
@@ -479,7 +480,7 @@ Normality assumption: An assumption of simple linear regression stating that the
 
 NumPy: An essential library that contains multidimensional array and matrix data structures and functions to manipulate them									
 
-O																			
+### O																			
 Object: A collection of data that consists of variables and methods or functions	
 
 Object type: A component category, usually associated with its respective class				
@@ -497,7 +498,7 @@ Outliers: Observations that are an abnormal distance from other values or an ove
 Output: A message stating what to do next																			
 Overfitting: When a model fits the observed or training data too specifically and is unable to generate suitable estimates for the general population						
 
-P																			
+### P																			
 P-value: The probability of observing results as extreme as those observed when the null hypothesis is true																			
 PACE: A workflow data professionals can use to remain focused on the end goal of any given dataset; stands for plan, analyze, construct, and execute								
 Package: A fundamental unit of shareable code that others have developed for a specific purpose																			
@@ -529,11 +530,11 @@ Programming languages: The words and symbols used to write instructions for comp
 Purposive sample: A method of non-probability sampling that involves researchers selecting participants based on the purpose of their study																			
 Python: A general-purpose programming language	
 					
-Q													
+### Q													
 
 Quartile: A value that divides a dataset into four equal parts					
 
-R																			
+### R																			
 R2 (The Coefficient of Determination): Measures the proportion of variation in the dependent variable, Y, explained by the independent variable(s), X								
 RACI chart: A visual that helps to define roles and responsibilities for individuals or teams to ensure work gets done efficiently; lists who is responsible, accountable, consulted, and informed for project tasks																			
 Random experiment: A process whose outcome cannot be predicted with certainty						
@@ -556,7 +557,7 @@ Right join: A way of combining data such that all the keys in the right datafram
 
 Root node: The first node of the tree, where the first decision is made				
 
-S															
+### S															
 Sample: A segment of a population that is representative of the entire population	
 
 Sample size: The number of individuals or items chosen for a study or experiment 
@@ -626,7 +627,7 @@ symmetric_difference(): A function that finds elements from both sets that are m
 
 Syntax: The structure of code words, symbols, placement, and punctuation																Systematic random sample: A probability sampling method that puts every member of a population into an ordered sequence, chooses a random starting point in the sequence, and selects members for the sample at regular intervals						
 
-T																			
+### T																			
 Tableau: A business intelligence and analytics platform that helps people visualize, understand, and make decisions with data															
 Tabular data: Data that is in the form of a table, with rows and columns 
 
@@ -640,14 +641,14 @@ tuple(): A function that transforms input into tuples
 Two-Way ANOVA: A type of statistical testing that compares the means of one continuous dependent variable based on three or more groups of two categorical variables							
 type(): A function used to identify the type of data in a list
 							
-U																			
+### U																			
 Undercoverage bias: Refers to when some members of a population are inadequately represented in a sample																			
 union(): A function that finds all the elements from both sets
 													Unsupervised model: A machine learning model that is used to discover the natural structure of the data, finding relationships within unlabeled data																			
 Upper limit: When constructing an interval, the calculation of the sample means plus the margin of error																			
 Upsampling: The process of taking observations from the minority class and either adding copies of those observations to the dataset or generating new observations to add to the dataset												
 
-V														
+### V														
 Validating: The process of verifying that the data is consistent and high quality; one of the six practices of EDA																			
 values(): A dictionary method to retrieve only the dictionary’s values
 						
@@ -659,16 +660,14 @@ Vectorization: A process that enables operations to be performed on multiple com
 					
 Voluntary response sample: A method of non-probability sampling that consists of members of a population who volunteer to participate in a study						
 
-W													
+### W													
 Ward: Merges two clusters whose merging will result in the lowest inertia																Weak learner: A model that performs slightly better than randomly guessing																While loop: A loop that instructs the computer to continuously execute the code based on the value of a condition									
 
-X													
+### X													
 XGBoost (extreme gradient boosting): An optimized GBM package				
 
-Z												
+### Z												
 Zero Frequency problem: Occurs when the dataset has no occurrences of a class label and some value of a predictor variable together		
 
 Z-score: A measure of how many standard deviations below or above the population mean a data point is					
 														
-						
-
